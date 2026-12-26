@@ -1,0 +1,105 @@
+:root {
+  --main-color: #7F2CCB;
+  --accent-color: #FF84E8;
+  --dark-text: #2A2D43;
+  --light-bg: #FFA9E7;
+  --white: #FFFFFF;
+}
+/* General styling */
+body {                              font-family: 'Open Sans', sans-serif; background-color: var(--light-bg);
+color: var(--dark-text);
+margin: 0; 
+padding: 20px;    
+line-height: 1.6;                     }
+
+
+/* Header styling*/
+header{
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+
+/* Main content*/
+main{
+  max-width: 900px;
+  margin: 20px auto;
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+/* Headings */
+h1, h2, h3{
+  color: #1a365d;
+  font-family: 'Poppins', sans-serif;
+}
+h1{
+  color: var(--main-color);
+  font-size: 32px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+/* Paragraphs */
+p {
+  line-height: 1.6;
+}
+
+/* Links */
+a {
+  color: #0077cc;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: left;
+}
+
+/* Forms */
+input, textarea, button{
+  padding: 10px;
+  marging:5px 0;
+}
+a {
+  color: var(--main-color);
+  text-decoration: none;
+}
+
+a:hover{
+  color: var(--accent-color);
+  text-decoration: underline;
+}
+
+section {
+  background-color: var(--white);
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0 0, 1);
+}
+
+.hero {
+  background-image: url("My Picture .jpg");
+  background-size: cover;
+  background-position: center;
+  color: white;
+}
+
+.hero h1{
+  color: white;
+  text-shadow: 2px 2px 5px black;
+}
